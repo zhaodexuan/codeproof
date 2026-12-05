@@ -1,4 +1,6 @@
-﻿# codeproof
+# codeproof
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24861048.svg)](https://doi.org/10.5281/zenodo.24861048)
 
 Reference-band verdicts and audit artifacts for validating LLM text coders.
 
@@ -37,7 +39,7 @@ perfect additional human rater satisfies by construction.
 ```r
 # from CRAN (after release) or GitHub:
 # install.packages("codeproof")
-remotes::install_github("<owner>/codeproof")
+remotes::install_github("zhaodexuan/codeproof")
 ```
 
 ## Usage
@@ -47,9 +49,12 @@ See the package documentation (`?reference_distribution`, `?a_tier_verdict`,
 
 ## Citation
 
-Dexuan Zhao, Zhizhong Xu, and Dan Zhu. *Reference bands, not thresholds: a
-defensible framework for validating large language models as text coders.*
-Manuscript in preparation (2026).
+- Software: Dexuan Zhao, Zhizhong Xu, and Dan Zhu (2026). *codeproof - Reference-band
+  verdicts for LLM text coders* (Version v0.1.0) [Computer software]. Zenodo.
+  https://doi.org/10.5281/zenodo.24861049
+- Methods: Dexuan Zhao, Zhizhong Xu, and Dan Zhu. *Reference bands, not thresholds: a
+  defensible framework for validating large language models as text coders.*
+  Manuscript in preparation (2026).
 
 ## License
 

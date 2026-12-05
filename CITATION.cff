@@ -1,4 +1,4 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 title: codeproof - Reference-band verdicts for LLM text coders
 message: If you use this software, cite the methods manuscript.
 authors:
@@ -9,4 +9,6 @@ authors:
   - family-names: Zhu
     given-names: Dan
 version: 0.1.0
+date-released: "2026-12-05"
 license: GPL-3.0
+doi: 10.5281/zenodo.24861049
