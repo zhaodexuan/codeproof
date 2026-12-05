@@ -1,0 +1,31 @@
+Package: codeproof
+Type: Package
+Title: Reference-Band Verdicts and Audit Artifacts for Validating LLM Text Coders
+Version: 0.1.0
+Authors@R: c(
+    person(given = "Dexuan", family = "Zhao", role = "aut",
+           comment = c(affiliation = "Basic Education College, Putian University")),
+    person(given = "Zhizhong", family = "Xu", role = "aut",
+           comment = c(affiliation = "Basic Education College, Putian University")),
+    person(given = "Dan", family = "Zhu", email = "zhudan@ptu.edu.cn",
+           role = c("aut", "cre"),
+           comment = c(affiliation = "Basic Education College, Putian University"))
+    )
+Description: Validates large language models (LLMs) as text coders against a
+    human reference standard using reference-band verdicts: an LLM passes when
+    its agreement with the human majority falls within a bootstrap reference
+    band estimated from the human coders' own leave-one-out reproducibility.
+    Includes an excluded-coder human-anchor acceptance test, stability and
+    reverse probes, a two-layer drift audit (guard and certificate), schema-
+    versioned JSONL audit artifacts, and simulation-based calibration of the
+    verdict rule. Demonstrated on two construct domains with opposite verdict
+    outcomes at constant kappa. Designed for the 'codeproof' workflow described
+    in the accompanying methods manuscript; consumes generalizability-theory
+    estimates (e.g. 'Gtheory4LLM') as verdict inputs rather than re-implementing
+    them.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats, utils
+Suggests: ellmer, jsonlite, stringi, digest, testthat (>= 3.0.0)
+Config/testthat/edition: 3

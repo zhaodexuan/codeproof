@@ -1,0 +1,12 @@
+﻿cff-version: 1.2.0
+title: codeproof - Reference-band verdicts for LLM text coders
+message: If you use this software, cite the methods manuscript.
+authors:
+  - family-names: Zhao
+    given-names: Dexuan
+  - family-names: Xu
+    given-names: Zhizhong
+  - family-names: Zhu
+    given-names: Dan
+version: 0.1.0
+license: GPL-3.0
