@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: codeproof - Reference-band verdicts for LLM text coders
+title: codeproof - Reference-Band Verdicts and Audit Artifacts for Validating Large Language Models as Text Coders
 message: If you use this software, cite the methods manuscript.
 authors:
   - family-names: Zhao
