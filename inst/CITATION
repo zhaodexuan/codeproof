@@ -1,15 +1,15 @@
 citHeader("To cite codeproof in publications use:")
 
-citEntry(
-  entry = "Manual",
-  title = "codeproof: Reference-Band Verdicts and Audit Artifacts for Validating LLM Text Coders",
-  author = personList(
-    as.person("Dexuan Zhao"),
-    as.person("Zhizhong Xu"),
-    as.person("Dan Zhu")
+bibentry(
+  bibtype = "Manual",
+  title = "codeproof: Reference-Band Verdicts and Audit Artifacts for Validating Large Language Models as Text Coders",
+  author = c(
+    person(given = "Dexuan", family = "Zhao"),
+    person(given = "Zhizhong", family = "Xu"),
+    person(given = "Dan", family = "Zhu", email = "zhudan@ptu.edu.cn")
   ),
   year = "2026",
   note = "R package version 0.1.0",
   url = "https://github.com/zhaodexuan/codeproof",
-  textVersion = "Zhao, D., Xu, Z., & Zhu, D. (2026). codeproof: Reference-Band Verdicts and Audit Artifacts for Validating LLM Text Coders (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24861049"
+  textVersion = "Zhao, D., Xu, Z., & Zhu, D. (2026). codeproof: Reference-Band Verdicts and Audit Artifacts for Validating Large Language Models as Text Coders (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24861049"
 )
